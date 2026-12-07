@@ -66,11 +66,10 @@ Jest runs the unit tests for the books, categories and loans services and prints
 
 ### 1. Create the infrastructure with Terraform
 
-The D1 databases and the Pages projects are defined in the [`library-management-infra`](https://github.com/OmarPCode/library-management-infra) repository.
+The D1 databases and the Pages projects are defined in the [`infra/`](https://github.com/OmarPCode/library-management-system/tree/main/infra) folder.
 
 ```bash
-git clone https://github.com/OmarPCode/library-management-infra.git
-cd library-management-infra
+cd infra
 cp terraform.tfvars.example terraform.tfvars
 ```
 
@@ -110,7 +109,7 @@ The first deployment of the Worker prints its URL (`https://biblioteca-backend.<
 
 ### 4. Configure GitHub
 
-In your fork, go to **Settings → Secrets and variables → Actions** and add:
+In your copy of the repository on GitHub, go to **Settings → Secrets and variables → Actions** and add:
 
 | Secret | Where to get it |
 |---|---|
