@@ -66,11 +66,11 @@ Jest runs the unit tests for the books, categories and loans services and prints
 
 ### 1. Create the infrastructure with Terraform
 
-The D1 databases and the Pages projects are defined in the [`infra-terraform`](https://github.com/OmarPCode/infra-terraform) repository.
+The D1 databases and the Pages projects are defined in the [`library-management-infra`](https://github.com/OmarPCode/library-management-infra) repository.
 
 ```bash
-git clone https://github.com/OmarPCode/infra-terraform.git
-cd infra-terraform
+git clone https://github.com/OmarPCode/library-management-infra.git
+cd library-management-infra
 cp terraform.tfvars.example terraform.tfvars
 ```
 

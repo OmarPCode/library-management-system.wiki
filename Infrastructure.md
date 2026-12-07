@@ -11,7 +11,7 @@
 | Cloudflare Worker | `biblioteca-backend` | Dev | Wrangler (pipeline) |
 | Cloudflare Worker | `biblioteca-backend-prod` | Prod | Wrangler (pipeline) |
 
-The Terraform code is in the [`infra-terraform`](https://github.com/OmarPCode/infra-terraform) repository.
+The Terraform code is in the [`library-management-infra`](https://github.com/OmarPCode/library-management-infra) repository.
 
 ## Diagram
 
@@ -25,7 +25,7 @@ graph TB
         DockerHub["Docker Hub images"]
     end
 
-    subgraph Terraform["infra-terraform"]
+    subgraph Terraform["library-management-infra"]
         TF["terraform apply - Cloudflare provider"]
     end
 
