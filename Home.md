@@ -19,6 +19,8 @@ Build a web application to manage a library and its loans, using a container-bas
 
 ## Wiki pages
 
+- [Getting Started](Getting-Started): run it locally and deploy it
+- [User Guide](User-Guide): how to use the application
 - [Components and Class Diagram](Components)
 - [Tech Stack](Tech-Stack)
 - [Infrastructure](Infrastructure)
