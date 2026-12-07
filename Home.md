@@ -1,28 +1,26 @@
-# Sistema Web de Gestión de Biblioteca y Préstamos
+# Library Management System
 
-## Descripción del Proyecto
+A web application to manage a library's book catalog and track loans and returns. Users can register books, organize them by category, check availability, lend books and register returns.
 
-Sistema web para administrar el catálogo de libros y controlar los préstamos de una biblioteca. Permite registrar libros, organizarlos por categorías, consultar disponibilidad, realizar préstamos y registrar devoluciones.
+The project covers the full development and delivery workflow with DevOps practices: unit tests, Docker containers, a CI/CD pipeline with GitHub Actions, deployment on Cloudflare and infrastructure as code with Terraform.
 
-El proyecto incluye el flujo completo de desarrollo y despliegue con prácticas DevOps: pruebas unitarias, contenedores Docker, pipeline CI/CD con GitHub Actions, despliegue en Cloudflare e infraestructura como código con Terraform.
+## Problem
 
-## Problema que Resuelve
+Many small and school libraries track books by hand, which leads to:
 
-Muchas bibliotecas pequeñas o escolares llevan el control de libros de forma manual, lo que provoca:
+- Little traceability of loans and returns
+- A disorganized catalog
+- Errors in the records
+- Difficulty knowing which books are available
 
-- Poca trazabilidad de préstamos y devoluciones
-- Desorganización del catálogo
-- Errores en registros
-- Dificultad para saber qué libros están disponibles
+## Goal
 
-## Objetivo General
+Build a web application to manage a library and its loans, using a container-based architecture and continuous integration practices, so that books, users and loans are handled in an organized, traceable and deployable way.
 
-Desarrollar una aplicación web para la gestión de biblioteca y control de préstamos, utilizando una arquitectura basada en contenedores, incorporando prácticas de integración continua y administrando libros, usuarios y préstamos de forma ordenada, trazable y desplegable.
+## Wiki pages
 
-## Páginas de este Wiki
-
-- [Componentes y Diagrama de Clases](Componentes)
-- [Stack Tecnológico](Stack-Tecnologico)
-- [Diagrama de Infraestructura](Infraestructura)
-- [Diagrama de Deployment](Deployment)
-- [Estrategia de Ramas](Estrategia-de-Ramas)
+- [Components and Class Diagram](Components)
+- [Tech Stack](Tech-Stack)
+- [Infrastructure](Infrastructure)
+- [Deployment](Deployment)
+- [Branching Strategy](Branching-Strategy)
